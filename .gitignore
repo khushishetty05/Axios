@@ -1,0 +1,31 @@
+# Virtual Environment
+.venv/
+.venv
+venv
+# ChromaDB local storage
+chroma_db/
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+
+# macOS
+.DS_Store
+
+# Live network logs
+live_network_logs.jsonl
+
+# Incident history
+data/incident_history.md
+
+# Audit trail
+logs/audit_trail.jsonl
